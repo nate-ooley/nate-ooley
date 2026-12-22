@@ -4,6 +4,10 @@ I work on data imports and developer tools in Python and TypeScript.
 
 ## Open source achievements
 
+**[Mirabase · Merged PR #434](https://github.com/mirabase/mirabase/pull/434)**
+
+I built a TypeScript example where an agent proposes a handbook edit and a person decides what gets published. It shows approval, rejection and what happens when the file changes during review. The [maintainer tested eight ways to break the example](https://github.com/mirabase/mirabase/pull/434#issuecomment-7952510074), and the test caught all eight.
+
 **[Actual Budget · Merged PR #10034](https://github.com/actualbudget/actual/pull/10034)**
 
 A YNAB4 import could make a paycheck look available twice. I fixed the importer so income reserved for next month stays reserved, with the deposit still on its original date. The [reporter confirmed the fix with 13 years of budget data](https://github.com/actualbudget/actual/pull/10034#issuecomment-7924436722).
