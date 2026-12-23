@@ -4,6 +4,10 @@ I work on data imports and developer tools in Python and TypeScript.
 
 ## Open source achievements
 
+**[NVIDIA CUDA-Q Pulse · Merged PR #1192](https://github.com/NVIDIA/cudaq-pulse/pull/1192)**
+
+A typo in a `SweepResult` attribute could send Python users looking for the problem in `SimulationResult`. I fixed the error so it names the sweep and Python can suggest the right attribute. I also added a regression test.
+
 **[Mirabase · Merged PR #434](https://github.com/mirabase/mirabase/pull/434)**
 
 I built a TypeScript example where an agent proposes a handbook edit and a person decides what gets published. It shows approval, rejection and what happens when the file changes during review. The [maintainer tested eight ways to break the example](https://github.com/mirabase/mirabase/pull/434#issuecomment-7952510074), and the test caught all eight.
