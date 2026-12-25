@@ -4,6 +4,10 @@ I work on data imports and developer tools in Python and TypeScript.
 
 ## Open source achievements
 
+**[Clevis · Merged PR #2128](https://github.com/nazarli-shabnam/clevis/pull/2128)**
+
+I updated the scan history CSV to show which failed checks counted toward the score and which were waived. It also warns when the list of affected repositories may be incomplete.
+
 **[NVIDIA CUDA-Q Pulse · Merged PR #1192](https://github.com/NVIDIA/cudaq-pulse/pull/1192)**
 
 A typo in a `SweepResult` attribute could send Python users looking for the problem in `SimulationResult`. I fixed the error so it names the sweep and Python can suggest the right attribute. I also added a regression test.
